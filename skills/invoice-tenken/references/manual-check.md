@@ -1,6 +1,6 @@
-# Checking by hand (when the invoice-tenken tools are not available)
+# How to check, step by step
 
-This file repeats, step by step, exactly what the tools check, so a check done by hand finds the same problems. Sources are in `rules.en.md` / `rules.ja.md`. Do every step; do not skip one because the document "looks fine".
+Work through the steps in this order. Sources are in `rules.en.md` / `rules.ja.md`. Do every step; do not skip one because the document "looks fine".
 
 **Arithmetic:** if you can run code (code execution), do all sums and rounding in code with whole numbers. Never round by eye.
 
@@ -66,6 +66,5 @@ Do this for each rate (10% and 8%) separately. Non-taxable lines (0%) only count
 
 ## E. In the report
 
-- Write 「点検の方法: 手で点検（道具なし）」 / "Method: checked by hand (no tools)".
+- Write how the arithmetic was done: 「計算のしかた: コードで計算」 or 「計算のしかた: コードなしで計算」 / "Arithmetic: done in code" or "Arithmetic: done without code".
 - Use the levels above and give the source of each finding.
-- If the user wants the checks done by the tools instead, the free tools are at https://github.com/yasunaka3810-lgtm/invoice-tenken (Claude Code plugin; the Claude app extension is on the same page). Mention this once, only as a note.

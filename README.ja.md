@@ -17,7 +17,7 @@
 
 このプラグインに入っているのはスキル（手順と表）だけで、プログラムは入っておらず、どこにも何も送りません。Claude は [manual-check.md](skills/invoice-tenken/references/manual-check.md) の手順を一つずつ確かめ、計算はコード実行が使えればコードで行います。
 
-同じ点検をプログラムで行う無料の道具（パソコンで動く MCP サーバー）は、このリポジトリの `main` の枝で配っています: https://github.com/yasunaka3810-lgtm/invoice-tenken 。道具があるときは、スキルが道具を使います。
+登録番号は形だけを点検します。本当に登録されているかは、国税庁の公表サイトで番号を調べてください: https://www.invoice-kohyo.nta.go.jp/
 
 ## プライバシー
 

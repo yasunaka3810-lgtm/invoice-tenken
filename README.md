@@ -15,9 +15,9 @@ Every finding is reported as an error, a warning or a note, with its official so
 
 ## How the checks are done
 
-This plugin contains only the skill (instructions and reference tables). It has no program and sends nothing anywhere. Claude follows [skills/invoice-tenken/references/manual-check.md](skills/invoice-tenken/references/manual-check.md), which spells out every rule with the same error / warning / note levels, and uses code execution for the arithmetic when it is available.
+This plugin contains only the skill (instructions and reference tables). It has no program and sends nothing anywhere. Claude follows [skills/invoice-tenken/references/manual-check.md](skills/invoice-tenken/references/manual-check.md), which spells out every rule and its level (error, warning or note), and uses code execution for the arithmetic when it is available.
 
-Free **check tools** that do the same checks in code (a local MCP server) are available separately in the `main` branch of this repository: https://github.com/yasunaka3810-lgtm/invoice-tenken . When those tools are present, the skill uses them.
+It checks the form of a registration number, not whether the issuer is really registered. Look that up on the National Tax Agency's publication site: https://www.invoice-kohyo.nta.go.jp/ .
 
 ## Privacy
 

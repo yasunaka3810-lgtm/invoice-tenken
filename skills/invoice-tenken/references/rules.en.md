@@ -1,6 +1,6 @@
 # Rules and sources (English)
 
-Every rule comes from official sources only. When a source gets a new edition, update this table and `server/src/lib/sources.ts` together. English wording is an explanatory translation; the Japanese originals are authoritative.
+Every rule comes from official sources only. English wording is an explanatory translation; the Japanese originals are authoritative.
 
 | What is checked | Rule | Source |
 |---|---|---|
@@ -15,7 +15,6 @@ Every rule comes from official sources only. When a source gets a new edition, u
 | Registration number format | corporations: "T" + corporate number (13 digits); others: "T" + 13 digits that are neither a My Number nor a corporate number | NTA publication site, "What is a registration number" |
 | Corporate number check digit | 9 − (Σ Pn×Qn mod 9); Pn = n-th digit of the 12-digit base from the right, Qn = 1 (n odd) / 2 (n even) | NTA "Composition of the Corporate Number" (Ministerial Ordinance Art. 2) |
 | Check digit of other numbers | no published rule found → a mismatch is only "check manually" | (no official statement) |
-| Lookup | Web-API `/1/num` (by number) and `/1/valid` (number and date), up to 10 per request; each user needs their own ID, which must not be shared; show the Art. 6 attribution | Web-API spec Part 2 (Ver. 1.0); Web-API Terms Art. 6, 9 |
 | E-bookkeeping file names | include transaction date, amount and counterparty in a fixed order (e.g. `20210131_㈱霞商店_110000`); amount with or without tax, consistently; monthly statements may use issue date and total | NTA e-bookkeeping Q&A (electronic transactions, Jul. 2026) Q50, Q57, Q55 |
 | When search functions are not required | e.g. sales in the base period of ¥50 million or less and the data can be provided on a tax official's request | same Q&A, Q51 |
 

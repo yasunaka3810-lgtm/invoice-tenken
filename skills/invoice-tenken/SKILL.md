@@ -29,8 +29,8 @@ Checks Japanese invoices and receipts against the qualified invoice system (適�
    - issuer name and registration number (登録番号) exactly as printed, full-width characters and hyphens included;
    - transaction date, or the period for a monthly statement (e.g. "2026年10月分");
    - recipient name (宛名) — for `qualified`;
-   - each line: description, amount in whole yen, rate (10 / 8 / 0 for non-taxable) **only if the document shows it** (a rate column, a mark such as ＊ or ※ with a legend, or lines grouped under "8%対象"), whether the rate is printed on the line and whether it carries a reduced-rate mark;
-   - whether the document explains its reduced-rate mark, and whether reduced-rate items are listed in their own labelled section;
+   - each line: description, amount in whole yen, rate (10 / 8 / 0 for non-taxable) **only if the document shows it** (a rate column, a mark such as ＊ or ※ with a legend, or lines grouped under an "8%対象" heading or closed by an "8%対象" subtotal inside the list), whether the rate is printed on the line and whether it carries a reduced-rate mark;
+   - whether the document explains its reduced-rate mark, and whether reduced-rate items are listed in their own labelled section — an "8%対象" total in the summary below a list of mixed items is a per-rate total, not such a section;
    - per-rate totals: amount, whether the rate is printed next to it, and the tax printed for it;
    - whether amounts are tax-excluded (税抜) or tax-included (税込);
    - total tax and grand total as printed; tax printed on each line, if any;

@@ -34,7 +34,13 @@ For each item that is missing, report it at the level shown.
 | Recipient name (宛名) | error | info: not required | — |
 
 1. A number shared separately, for example in a customer code table, counts as written (NTA overview p. 6) — say so when the number is missing.
-2. An 8% item counts as indicated if **any** of these is true (NTA invoice Q&A Q73): the rate is printed on its line; it has a mark (＊, ※ …) **and** the document explains the mark; it is listed in a section labelled as reduced-rate; or reduced-rate items are on a separate invoice that says so.
+2. Do this whenever a line shows 8% **or** the document has an 8% total. An 8% item counts as indicated if **any** of these is true (NTA invoice Q&A Q73):
+   - the rate is printed on its line;
+   - it has a mark (＊, ※ …) **and** the document explains the mark;
+   - the 8% items are listed together and that group is labelled as reduced-rate, by a heading or by an 「8%対象」 subtotal row directly after the group, inside the list of items (the NTA's example ②);
+   - reduced-rate items are on a separate invoice that says so.
+
+   On a document with more than one rate, an 「8%対象」 total in the summary below the list is **not** one of these. It is the per-rate total (the next row of the table) and does not show which items are 8%. If that summary is the only place where 8% appears → **warning**, even when the amounts let you work out which item it is. Q73 does not mention this case, so leave the decision to a person; do not report it as an error or as passed.
 3. Simplified and return invoices need the per-rate tax **or** the applicable rate: **error** only if neither is shown.
 
 Also:
